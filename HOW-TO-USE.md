@@ -1,0 +1,1 @@
+First go to GTAG in your unity editor, find the Gorilla rig and double click it. Then delete the monke and add in B O B, adjust bob to your liking. Then save and run your game and have some REAL SCUFFED fun!
